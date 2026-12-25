@@ -7,7 +7,7 @@ import { bakeTextureSet, writeTextureSet, NOISE_TYPES, MAP_TYPES } from "../src/
 import { PRESETS, getPreset } from "../src/presets.mjs";
 import { startPlayground } from "../src/playground.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`shader-math-forge v${VERSION}

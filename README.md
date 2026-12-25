@@ -11,6 +11,16 @@ Zero external npm dependencies. Pure Node.js 20+ ESM.
 
 ---
 
+![Terminal demo of shader-math-forge](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/shader-math-forge lint raymarch.glsl
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why This Exists
 
 Shipping custom shaders in indie web and mobile games usually hits the same three walls:

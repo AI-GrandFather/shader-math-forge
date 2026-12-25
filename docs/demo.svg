@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 220" width="917" height="220" role="img" aria-label="Terminal output of shader-forge lint raymarch.glsl">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;white-space:pre}.l{opacity:0;animation:a .15s ease-out forwards}@keyframes a{to{opacity:1}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="917" height="220" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="20" y="60" style="fill:#7ee787">$</text><text x="36.86" y="60" font-weight="700">shader-forge lint raymarch.glsl</text>
+<g class="l" style="animation-delay:0.50s"><text x="20.0" y="92" textLength="404.6" lengthAdjust="spacingAndGlyphs">raymarch.glsl (fragment shader, #version 300 es)</text></g>
+<g class="l" style="animation-delay:0.55s"><text x="36.9" y="112" textLength="33.7" lengthAdjust="spacingAndGlyphs" style="fill:#e3b341" font-weight="700">WARN</text><text x="70.6" y="112" textLength="640.7" lengthAdjust="spacingAndGlyphs">  3:15  [unused-uniform] Uniform 'uTime' (float) is declared but never used.</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="20.0" y="132" textLength="564.8" lengthAdjust="spacingAndGlyphs">         hint: Remove unused uniforms to keep uniform buffers lean.</text></g>
+<g class="l" style="animation-delay:0.65s"><text x="36.9" y="152" textLength="33.7" lengthAdjust="spacingAndGlyphs" style="fill:#e3b341" font-weight="700">WARN</text><text x="70.6" y="152" textLength="750.3" lengthAdjust="spacingAndGlyphs">  5:165  [branch-in-loop] Dynamic 'if' branch inside a loop (depth 1) in fragment shader.</text></g>
+<g class="l" style="animation-delay:0.70s"><text x="20.0" y="172" textLength="876.7" lengthAdjust="spacingAndGlyphs">         hint: Replace dynamic branching with branchless step()/mix()/smoothstep() to prevent warp diver</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="20.0" y="192" textLength="666.0" lengthAdjust="spacingAndGlyphs">Summary: 0 error(s), 2 warning(s), 0 info(s) | Mobile GPU Tier: D (~596 cycles)</text></g>
+</svg>
