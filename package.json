@@ -1,0 +1,42 @@
+{
+  "name": "shader-math-forge",
+  "version": "1.0.0",
+  "description": "Local-first WebGL2/GLSL ES 3.00 shader linter, mobile GPU cost profiler, seamless procedural PBR texture/normal-map PNG baker, and hot-reloading browser shader playground. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "shader-forge": "./bin/shader-forge.mjs"
+  },
+  "exports": {
+    ".": "./src/glsl-analyzer.mjs",
+    "./png": "./src/png-encoder.mjs",
+    "./baker": "./src/noise-baker.mjs",
+    "./presets": "./src/presets.mjs",
+    "./playground": "./src/playground.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "play": "node bin/shader-forge.mjs play"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "webgl2",
+    "glsl",
+    "shader",
+    "shader-linter",
+    "mobile-gpu",
+    "procedural-textures",
+    "normal-map",
+    "gamedev",
+    "pbr",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/shader-math-forge.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/shader-math-forge#readme"
+}
