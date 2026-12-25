@@ -4,7 +4,7 @@
   "description": "Local-first WebGL2/GLSL ES 3.00 shader linter, mobile GPU cost profiler, seamless procedural PBR texture/normal-map PNG baker, and hot-reloading browser shader playground. Zero dependencies.",
   "type": "module",
   "bin": {
-    "shader-forge": "./bin/shader-forge.mjs"
+    "shader-forge": "bin/shader-forge.mjs"
   },
   "exports": {
     ".": "./src/glsl-analyzer.mjs",
@@ -36,7 +36,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/shader-math-forge.git"
+    "url": "git+https://github.com/AI-GrandFather/shader-math-forge.git"
   },
   "homepage": "https://github.com/AI-GrandFather/shader-math-forge#readme",
   "bugs": {
