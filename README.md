@@ -1,5 +1,10 @@
 # shader-math-forge
 
+[![CI](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 **Local-first WebGL2 / GLSL ES 3.00 shader linter, mobile GPU cost profiler, seamless procedural PBR texture/normal-map PNG baker, and hot-reloading browser shader playground.**
 
 Zero external npm dependencies. Pure Node.js 20+ ESM.
